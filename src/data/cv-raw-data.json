@@ -1,27 +1,24 @@
 {
-  "cvLanguage": "en",
+  "cvLanguage": "de",
   "meta": {
-    "pageTitle": "Lorem Musterfrau — CV"
+    "pageTitle": "Maria Palianioti— LL"
   },
   "ariaNavbarLabel": "Main",
   "sectionTitles": {
-    "experience": "Professional Experience",
-    "education": "Education",
-    "keyFacts": "Key facts",
-    "skills": "Skills",
-    "softSkills": "Soft Skills",
-    "languages": "Languages",
-    "generalInformation": "General Information",
-    "whyHireMe": "Why hire me?"
-  },
+    "experience": "Beruflicher Werdegang",
+    "education": "Aus- und Weiterbildung",
+    "Besondere Kenntnisse": "Besondere Kenntnisse",
+    "Kompetenzen": "Kompetenzen"
+    
+  }, 
+
   "person": {
-    "firstName": "Lorem",
-    "lastName": "Musterfrau",
-    "jobTitle": "Junior Web Developer",
-    "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit — I build simple, clear websites.",
-    "email": "lorem.musterfrau@email.com",
+    "firstName": "Maria",
+    "lastName": "Palianioti",
+    "jobTitle": "Technische Dokumentatorin",
+      "email": "palianiotiamaria@gmail.com",
     "phone": "+43 664 1234567",
-    "address": "Lorem ipsum 12, 8010 Graz"
+    "address": " 8010 Graz"
   },
   "photo": {
     "src": "/images/me.png",
@@ -29,12 +26,12 @@
   },
   "navigationElement": [
     {
-      "label": "About",
+      "label": "Über mich",
       "href": "#about",
       "confetti": { "emojis": ["✨"], "emojiSize": 15, "confettiNumber": 800 }
     },
     {
-      "label": "Professional Experience",
+      "label": "Beruflicher Werdegang",
       "href": "#professional-experience",
       "confetti": {
         "confettiColors": ["#ff0a54", "#ff477e", "#ff7096", "#ff85a1", "#fbb1bd"],
@@ -43,23 +40,28 @@
       }
     },
     {
-      "label": "Education",
+      "label": "Aus- und Weiterbildung",
       "href": "#education",
       "confetti": { "emojis": ["📚", "🎓"], "emojiSize": 40, "confettiNumber": 40 }
     },
     {
-      "label": "Key facts",
-      "href": "#key-facts",
+      "label": "Besondere Kenntnisse",
+      "href": "#Besondere Kenntnisse",
+      "confetti": { "emojis": ["💡", "⚡️", "🗝️"], "confettiNumber": 60 }
+    },
+    {
+      "label": "Kompetenzen",
+      "href": "#Kompetenzen",
       "confetti": { "emojis": ["💡", "⚡️", "🗝️"], "confettiNumber": 60 }
     }
   ],
   "experience": [
     {
-      "role": "Intern Web Developer",
-      "company": "Beispiel GmbH",
-      "start": "2024-03",
-      "end": "2024-08",
-      "description": "Built landing pages with HTML and CSS, and fixed small UI bugs."
+      "role": "Technische Dokumentatorin",
+      "company": "Olympia Electronics",
+      "start": "2015-01",
+      "end": "2020-02",
+      "description": "Erstellung technischer Dokumentationen und Montageanleitungen-\nAdministration des Dokumentenmanagementsystems LogicalDOC-Dokumentenverwaltung, Versionskontrolle und Pflege von Metadaten\n-Verwaltung von Benutzerrechten-Recherche, Prüfung und Strukturierung technischer Informationen"
     },
     {
       "role": "Retail Associate",
